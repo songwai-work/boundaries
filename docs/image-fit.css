@@ -26,3 +26,18 @@ body img {
   max-height: 100%;
   object-fit: contain;
 }
+/* 圖片頁含下方導覽列：改為上下排列 */
+body {
+  flex-direction: column;
+}
+body > div {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+}
+body > .ebook-nav {
+  flex: 0 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
