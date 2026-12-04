@@ -1,25 +1,65 @@
 <?xml version='1.0' encoding='utf-8'?>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="zh-TW" lang="zh-TW">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
         <meta name="calibre:cover" content="true"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
         <title>Cover</title>
         <style type="text/css" title="override_css">
-            @page {padding: 0pt; margin:0pt}
-            body { text-align: center; padding:0pt; margin: 0pt; min-height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
-            body > div:first-of-type { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-            svg { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%; }
-            .ebook-nav { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin: 0; padding: 0.75rem 1rem 1rem; border-top: 1px solid #cbd5e1; font: 0.95rem/1.5 sans-serif; }
-            .ebook-nav a { color: #2563eb; text-decoration: none; white-space: nowrap; }
+            @page { padding: 0pt; margin: 0pt; }
+            html { margin: 0; padding: 0; min-height: 100%; }
+            body {
+                text-align: center;
+                padding: 0;
+                margin: 0;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                overflow-x: hidden;
+                overflow-y: auto;
+                background: #121212;
+            }
+            .cover-image-wrap {
+                flex: 0 0 auto;
+                height: calc(100vh - 4.25rem);
+                min-height: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+            }
+            .cover-image-wrap img {
+                display: block;
+                width: auto;
+                height: auto;
+                max-width: 100%;
+                max-height: 100%;
+                object-fit: contain;
+            }
+            .ebook-nav {
+                flex: 0 0 auto;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 0.75rem;
+                width: 100%;
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0.75rem 1rem 1rem;
+                border-top: 1px solid #475569;
+                font: 0.95rem/1.5 sans-serif;
+            }
+            .ebook-nav a { color: #93c5fd; text-decoration: none; white-space: nowrap; }
             .ebook-nav a:hover, .ebook-nav a:focus { text-decoration: underline; }
-            @media screen and (max-width: 480px) { .ebook-nav { gap: 0.35rem; font-size: 0.88rem; } }
+            @media screen and (max-width: 480px) {
+                .cover-image-wrap { height: calc(100vh - 4.5rem); }
+                .ebook-nav { gap: 0.35rem; font-size: 0.88rem; }
+            }
         </style>
     </head>
     <body>
-        <div>
-            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1507" height="2200" viewBox="0 0 1507 2200" preserveAspectRatio="xMidYMid meet">
-                <image width="1507" height="2200" xlink:href="cover.jpeg"/>
-            </svg>
+        <div class="cover-image-wrap">
+            <img src="cover.jpeg" alt="《立界線得自由》封面"/>
         </div>
 
         <nav class="ebook-nav" aria-label="章節導覽">
